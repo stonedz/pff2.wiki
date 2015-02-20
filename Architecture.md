@@ -1,7 +1,5 @@
 _Architettura interna e funzionamento di pff2_
 
-[TOC]
-
 ## MVC
 
 Lo sviluppo di un'applicazione pff è strettamente correlato al pattern architetturale MVC. Per maggiori informazioni sul pattern ed una sua presentazione vedere [questa pagina su Wikipedia](http://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) e [questo articolo](http://www.codinghorror.com/blog/2008/05/understanding-model-view-controller.html).

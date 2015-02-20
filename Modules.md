@@ -1,7 +1,5 @@
 _Documentazione dei moduli forniti con pff. Per informazioni sul loro utilizzo consultare [Architecture](Architecture)_
 
-[TOC]
-
 ## Auth
 **Modulo per la gestione del sistema di autentificazione di utenti.**
 
