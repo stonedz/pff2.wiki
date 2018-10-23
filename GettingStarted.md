@@ -31,7 +31,7 @@ _Un breve documento per iniziare ad utilizzare velocemete pff2._
 }
 
 ```
-
+ - Configure the file in the fields: "name", "authors.name", "authors.email"
  - Finally run <code>php composer.phar install</code>
 
 ## Configuration
