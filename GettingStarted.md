@@ -19,7 +19,7 @@ _Un breve documento per iniziare ad utilizzare velocemete pff2._
         }
     ],
     "require": {
-        "stonedz/pff2": "~2"
+        "stonedz/pff2": "~2",
         "stonedz/pff2-doctrine": "*"
     },
     "autoload": {
