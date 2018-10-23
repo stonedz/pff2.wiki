@@ -63,7 +63,7 @@ All'interno di un'azione di un controller è possibile creare una View tramite l
 
 ```php
 <?php
-$myView = \pff\FView::create('view.php', $this->_app);
+$myView = \pff\Factory\FView::create('view.php', $this->_app);
 ```
 
 Il primo prarametro è il nome del file di template precedentemente creato all'interno della cartella app/views (è possibile specificare un percorso con directories come _nomeController/view.php_ se si desidera mantenere le viste divise per controller). Il secondo parametro è un riferimento all'istanza di App.
