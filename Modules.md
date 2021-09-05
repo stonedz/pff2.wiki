@@ -1,5 +1,7 @@
 _Documentazione dei moduli forniti con pff. Per informazioni sul loro utilizzo consultare [Architecture](Architecture)_
 
+Oltre ai moduli presenti all'interno del framework, altri moduli sono disponibili tramite [composer](https://getcomposer.org).
+
 ## Auth
 **Modulo per la gestione del sistema di autentificazione di utenti.**
 
